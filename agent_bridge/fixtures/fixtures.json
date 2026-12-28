@@ -1,0 +1,110 @@
+{
+  "creators": [
+    {
+      "creatorId": "c2",
+      "hasContact": true,
+      "platform": "TikTok",
+      "followers": 24000
+    },
+    {
+      "creatorId": "c1",
+      "hasContact": true,
+      "platform": "TikTok",
+      "followers": 10000
+    },
+    {
+      "creatorId": "c3",
+      "hasContact": false,
+      "platform": "TikTok",
+      "followers": 15000
+    }
+  ],
+  "projects": {
+    "p1": {
+      "projectId": "p1",
+      "expired": false,
+      "directory": {
+        "c1": "demo@example.org",
+        "c2": "DEMO@example.org"
+      }
+    }
+  },
+  "threads": {
+    "thread1": {
+      "deliverables": [
+        "video",
+        "post"
+      ]
+    }
+  },
+  "records": [
+    {
+      "id": "screen01",
+      "tool": "screen_creators",
+      "params": {
+        "followerMin": 10000
+      }
+    },
+    {
+      "id": "p1",
+      "tool": "plan_invite_batch",
+      "params": {
+        "projectId": "p1",
+        "creatorIds": [
+          "c1",
+          "c2",
+          "c3",
+          "c1"
+        ]
+      }
+    },
+    {
+      "id": "thread1",
+      "tool": "draft_negotiation",
+      "params": {
+        "threadId": "thread1",
+        "negotiationItems": [
+          {
+            "deliverableId": "video",
+            "proposal": "请核对视频报价"
+          }
+        ]
+      }
+    },
+    {
+      "id": "i1",
+      "status": "queued"
+    },
+    {
+      "id": "i2",
+      "status": "skipped/no_email"
+    },
+    {
+      "id": "i3",
+      "status": "duplicate/duplicate_email"
+    },
+    {
+      "id": "i4",
+      "status": "failed/drain_budget_exceeded"
+    },
+    {
+      "id": "i5",
+      "http": 429
+    },
+    {
+      "id": "i6",
+      "http": 401
+    },
+    {
+      "id": "i7",
+      "http": 403
+    },
+    {
+      "id": "i8"
+    },
+    {
+      "id": "i9",
+      "status": "sent"
+    }
+  ]
+}
